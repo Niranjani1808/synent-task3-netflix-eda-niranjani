@@ -55,5 +55,5 @@ The analysis provides an understanding of Netflix's content distribution, genres
 - Exploratory data analysis visualizations
 - Power BI dashboard
 - Dashboard screenshots
-- Dashboard screenshots
+
 
